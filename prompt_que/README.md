@@ -4,6 +4,8 @@ Queued implementation prompts for adding a software serial-bus decoder with
 register-map annotation to Better_Scope. Run them in order, one session each.
 Every prompt assumes you have read this file first.
 
+Open work now lives in `workflow/`: its tasks link back to the prompts here.
+
 ## Order and dependencies
 
 | #  | Prompt | Depends on | Status |
@@ -55,8 +57,8 @@ Mark a row Done here when its prompt is finished.
 ## Shared conventions for every prompt
 
 - Follow the user's global CLAUDE.md. Invoke the `python-rules` skill before
-  touching any `.py` file. Write/update `PROGRESS.md` with the plan before
-  editing. Stage files by name.
+  touching any `.py` file. Keep the plan and progress in the task file
+  in `workflow/`, not in `PROGRESS.md`. Stage files by name.
 - Keep the decode backend GUI-agnostic (like `better_scope/core.py`): no
   `dearpygui` imports outside `better_scope/gui/`. It must be usable from a
   script or notebook.

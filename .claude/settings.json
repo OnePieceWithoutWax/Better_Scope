@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "ask": [
+      "Edit(/CLAUDE.md)",
+      "Edit(/workflow/CLAUDE.md)",
+      "Edit(/.claude/**)"
+    ]
+  }
+}
